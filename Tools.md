@@ -8,6 +8,7 @@ Accutators:for metrics and health status of microservices <br>
 Swagger tool for documenting rest API's<br>
 API GateWay:netflix Api gateway <br>
 central logging:AWS cloud watch,kafka<br>
+<br>
 Tools
 Spring Cloud Sleuth: A library available as a part of Spring Cloud project. Lets you track the progress of subsequent microservices by adding the appropriate headers to the HTTP requests. The library is based on the MDC (Mapped Diagnostic Context) concept, where you can easily extract values put to context and display them in the logs.
 
